@@ -1,6 +1,7 @@
 sample custom view 
 
-``` <com.example.alaa.views.ui.productPage.components.SelectableProduct
+```
+ <com.example.alaa.views.ui.productPage.components.SelectableProduct
         android:layout_width="300dp"
         android:layout_height="300dp"
         android:background="#ccc"
