@@ -9,4 +9,6 @@ sample custom view
         app:exampleColor="#33b5e5"
         app:exampleDimension="24sp"
         app:exampleDrawable="@android:drawable/ic_menu_add"
-        app:exampleString="Hello, SelectableProduct" />```
+        app:exampleString="Hello, SelectableProduct" />
+
+```
