@@ -1,0 +1,30 @@
+'''
+ <com.example.alaa.customViews.MyCardText
+            android:id="@+id/hasVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/tx_title_product"
+            app:layout_constraintTop_toBottomOf="@id/banner"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:text="@string/video"
+            app:text_font="IranSansNumLight"
+            app:text_size="5sp"
+            app:card_radius="4dp"
+            app:card_color="@color/blue"
+            app:myIcon="@drawable/ic_done_black_24dp"/>
+
+        <com.example.alaa.customViews.MyCardText
+            android:id="@+id/hasBooklet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="@id/tx_title_product"
+            app:layout_constraintTop_toBottomOf="@id/banner"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:text="@string/booklet"
+            app:text_font="IranSansNumLight"
+            app:text_size="5sp"
+            app:card_radius="4dp"
+            app:card_color="@color/blue"
+            app:myIcon="@drawable/ic_close_black_24dp"/>
+
+'''
